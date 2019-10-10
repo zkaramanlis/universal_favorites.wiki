@@ -39,9 +39,7 @@
   <li>Google Drive authentication information like access keys and files created by Universal Favorites</li>
 </ul>
 
-<ul>
-<li>Cookies and Usage Data</li>
-</ul>
+<h2>Cookies and Usage Data</h2>
 
 <h4>Usage Data</h4>
 
