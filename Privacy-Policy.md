@@ -34,8 +34,10 @@
 <p>We collect several different types of information for various purposes to provide and improve our Service to you.</p>
 
 <h3>Types of Data Collected</h3>
-Browser information such as bookmarks, browser type, or opened web pages
-Google Drive authentication information like access keys and files created by Universal Favorites
+<ul>
+  <li>Browser information such as bookmarks, browser type, or opened web pages</li>
+  <li>Google Drive authentication information like access keys and files created by Universal Favorites</li>
+</ul>
 
 <ul>
 <li>Cookies and Usage Data</li>
