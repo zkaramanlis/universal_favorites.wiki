@@ -118,7 +118,6 @@
 <h2>Contact Us</h2>
 <p>If you have any questions about this Privacy Policy, please contact us:</p>
 <ul>
-        <li>By email: zachary.karamanlis@tutantoa.com</li>
-            <li>By visiting this page on our website: https://github.com/zkaramanlis/universal_favorites</li>
-      
-        </ul>
+  <li>By email: zachary.karamanlis@tutantoa.com</li>
+  <li>By visiting this page on our website: https://github.com/zkaramanlis/universal_favorites</li>
+</ul>
